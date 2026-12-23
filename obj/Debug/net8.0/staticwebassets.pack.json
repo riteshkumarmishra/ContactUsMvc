@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Ritesh Mishra\\1171\\Projects\\ContactUsMvc\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ContactUsMvc.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ContactUsMvc.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ContactUsMvc.props",
+      "PackagePath": "build\\ContactUsMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ContactUsMvc.props",
+      "PackagePath": "buildMultiTargeting\\ContactUsMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ContactUsMvc.props",
+      "PackagePath": "buildTransitive\\ContactUsMvc.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

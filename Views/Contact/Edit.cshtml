@@ -1,0 +1,4 @@
+@model Contact
+@{ViewData["Title"]="Edit Contact";}<div class="form-shell"><a asp-action="Index">← Back to messages</a><h2 class="mt-3">Edit contact</h2><form asp-action="Edit" method="post" class="mt-4"><input asp-for="ContactId" type="hidden"><partial name="_Form" model="Model" /><div class="mt-4"><button class="btn btn-primary px-4">Save changes</button> <a asp-action="Index" class="btn btn-light">Cancel</a></div></form></div>
+
+@section Scripts{<partial name="_ValidationScriptsPartial"/>}

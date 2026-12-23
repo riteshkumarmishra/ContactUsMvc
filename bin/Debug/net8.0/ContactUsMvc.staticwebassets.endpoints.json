@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "298"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 22 Dec 2026 23:38:28 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.fn7xcmcq4m.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "298"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 22 Dec 2026 23:38:28 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fn7xcmcq4m"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0="
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        }
+      ]
+    }
+  ]
+}

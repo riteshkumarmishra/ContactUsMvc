@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "E0vsIaPeWJVgnDRE0OV/tFNtxPY6TF2A+0o9lBcC4So=",
+  "Source": "ContactUsMvc",
+  "BasePath": "_content/ContactUsMvc",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ContactUsMvc\\wwwroot",
+      "Source": "ContactUsMvc",
+      "ContentRoot": "D:\\Ritesh Mishra\\1171\\Projects\\ContactUsMvc\\wwwroot\\",
+      "BasePath": "_content/ContactUsMvc",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Ritesh Mishra\\1171\\Projects\\ContactUsMvc\\wwwroot\\css\\site.css",
+      "SourceId": "ContactUsMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ritesh Mishra\\1171\\Projects\\ContactUsMvc\\wwwroot\\",
+      "BasePath": "_content/ContactUsMvc",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "fn7xcmcq4m",
+      "Integrity": "+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "D:\\Ritesh Mishra\\1171\\Projects\\ContactUsMvc\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "298"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 22 Dec 2026 23:38:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.fn7xcmcq4m.css",
+      "AssetFile": "D:\\Ritesh Mishra\\1171\\Projects\\ContactUsMvc\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "298"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 22 Dec 2026 23:38:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fn7xcmcq4m"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+4g4HmrtjAR7EdtY1l0gSmXkSoH1ATEjQcrq+wnGfp0="
+        }
+      ]
+    }
+  ]
+}

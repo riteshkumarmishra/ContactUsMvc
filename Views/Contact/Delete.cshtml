@@ -1,0 +1,2 @@
+@model Contact
+@{ViewData["Title"]="Delete Contact";}<div class="form-shell"><a asp-action="Index">← Back to messages</a><h2 class="mt-3 text-danger">Delete contact</h2><p>Are you sure you want to permanently delete this message?</p><div class="alert alert-light border"><b>@Model.FullName</b><br>@Model.Email<br>@Model.Subject</div><form asp-action="Delete" method="post"><input type="hidden" name="id" value="@Model.ContactId"><button class="btn btn-danger">Yes, delete</button> <a asp-action="Index" class="btn btn-light">Cancel</a></form></div>
